@@ -1,0 +1,15 @@
+.nav .brand {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+}
+
+.nav .brand::before {
+  content: none;
+}
+
+.stepdex-site-logo {
+  display: block;
+  width: 52px;
+  height: 52px;
+}
