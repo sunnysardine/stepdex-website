@@ -16,3 +16,51 @@ body.sd-home .sd-header{position:absolute;inset:0 0 auto;background:transparent}
 @media(max-width:480px){.sd-header .wrap{width:calc(100% - 32px)}.sd-header .brand{font-size:17px;gap:9px}.stepdex-site-logo{width:42px;height:42px}}
 .site-footer p{margin:13px 0}.site-footer .footer-bottom{padding-bottom:48px}
 .site-footer{background:#080612;color:#f6f0e3;padding:72px 0 24px;border-top:3px solid #C8901A}.site-footer .footer-grid{display:grid;grid-template-columns:1.45fr 1fr 1fr 1fr;gap:clamp(22px,3vw,56px)}.site-footer a{color:inherit;text-decoration:none}.site-footer a:hover{text-decoration:underline;text-underline-offset:4px}.site-footer .footer-brand{font-weight:800;letter-spacing:.12em;font-size:18px}.site-footer h2{font:700 12px 'Nunito Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d4a84b;margin:0 0 18px}.site-footer .footer-grid>div:not(:first-child)>a{display:block;margin:0 0 11px;font-size:13px;line-height:1.5}.site-footer p{font-size:13px;line-height:1.75;color:#c9c0b2;max-width:310px}.site-footer .footer-tagline{font-weight:800;color:#f6f0e3}.site-footer .footer-bottom{border-top:1px solid #ffffff24;margin-top:48px;padding-top:22px;display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap;font-size:11px;color:#aaa2b0}@media(max-width:900px){.site-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.site-footer .footer-grid{grid-template-columns:1fr}.site-footer{padding-top:48px}}.tm-reg{font-size:.55em;vertical-align:super;line-height:0;letter-spacing:0;font-weight:inherit}
+
+/* DS4.5 website actions. Use .sd-cta and .sd-secondary for new actions.
+   Existing templates keep their original semantic links and destinations. */
+:root {
+  --sd-action-gold: #d5a54b;
+  --sd-action-dark: #080612;
+  --sd-action-ink: #1a1410;
+}
+main :is(.sd-actions,.prog-actions,.v-actions,.cta-btns,.enrol-ctas,.cta-buttons) {
+  display:flex; flex-wrap:wrap; align-items:stretch; gap:10px;
+  margin-block:18px;
+}
+body main a:is(.sd-cta,.btn.secondary,.btn,.v-button,.text-link,.pf-link,.btn-pricing,
+  .btn-primary,.btn-ghost,.btn-ink-solid,.btn-strategy,.btn-outline,
+  .prog-actions > a,.cards > article > a,main > a,a[href^="https://www.google.com/maps/"]) {
+  --sd-bg:var(--sd-action-gold);
+  --sd-fg:var(--sd-action-ink);
+  --sd-edge:transparent;
+  --sd-hover:#e9bb63;
+  display:inline-block; box-sizing:border-box; vertical-align:middle;
+  margin:0; padding:13px 23px; min-height:46px; max-width:100%;
+  border:1px solid var(--sd-edge); border-radius:0;
+  background:var(--sd-bg); color:var(--sd-fg);
+  font:800 12px/1.5 'Nunito Sans','Noto Sans TC',sans-serif;
+  letter-spacing:.1em; text-transform:uppercase; text-align:center;
+  white-space:normal; overflow-wrap:anywhere; text-decoration:none;
+  transition:background-color .16s ease;
+}
+body main a:any-link:is(.sd-cta.sd-secondary,.btn.secondary,.v-button.secondary,
+  .btn-ghost,.btn-outline,.prog-actions > a + a,main > a + a) {
+  --sd-bg:var(--sd-action-dark); --sd-fg:#fff; --sd-edge:#95949c; --sd-hover:#29253a;
+}
+body main a:is(.btn,.pf-link,.btn-pricing,.text-link,main > a) {margin-block:12px 0}
+body main a:is(.btn + .btn,main > a + a) {margin-inline-start:10px}
+body main a:is(.sd-cta,.btn.secondary,.btn,.v-button,.text-link,.pf-link,.btn-pricing,
+  .btn-primary,.btn-ghost,.btn-ink-solid,.btn-strategy,.btn-outline,
+  .prog-actions > a,.cards > article > a,main > a,a[href^="https://www.google.com/maps/"]):is(:hover,:focus-visible) {
+  background:var(--sd-hover); color:var(--sd-fg); text-decoration:underline; text-underline-offset:4px;
+}
+body main a:focus-visible {outline:3px solid #080612; outline-offset:3px; box-shadow:0 0 0 3px white}
+@media (max-width:600px) {
+  body main a:is(.sd-cta,.btn.secondary,.btn,.v-button,.text-link,.pf-link,.btn-pricing,
+    .btn-primary,.btn-ghost,.btn-ink-solid,.btn-strategy,.btn-outline,
+    .prog-actions > a,.cards > article > a,main > a,a[href^="https://www.google.com/maps/"]) {
+    width:100%; padding-inline:14px; margin-inline:0;
+  }
+}
+@media (prefers-reduced-motion:reduce) {body main a {transition:none}}
