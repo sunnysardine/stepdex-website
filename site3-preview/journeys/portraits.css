@@ -1,0 +1,15 @@
+/* STEPDEX Journey portraits — responsive on homepage and journey pages. */
+img.journey-portrait{display:block;max-width:100%;width:100%;height:auto;object-fit:cover;object-position:center 25%;background:#f2e2ce}
+.j-tile>.journey-portrait,#pathways .pathway-card>.journey-portrait{width:min(100%,190px);height:270px;max-height:36vw}
+.j-tile-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:17px}.j-tile-copy .link{align-self:flex-start}
+.j-character-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,220px);gap:clamp(24px,5vw,80px);align-items:center}.j-character-intro>.journey-portrait{width:100%;height:310px;max-height:40vw}.j-character-copy,.pathway-copy{min-width:0}
+#pathways .pathway-card{min-width:0}#pathways .pathway-copy h3{margin-top:18px}
+@media(max-width:760px){
+ .j-tile,#pathways .pathway-card{display:grid;grid-template-columns:clamp(88px,26vw,142px) minmax(0,1fr);align-items:start;gap:clamp(12px,4vw,20px);min-width:0}
+ .j-tile>.journey-portrait,#pathways .pathway-card>.journey-portrait{width:100%;height:clamp(132px,39vw,213px);max-height:none}
+ .j-tile-copy{gap:10px}.j-tile h3,#pathways .pathway-copy h3{font-size:clamp(27px,6.2vw,36px);line-height:1.1;margin:0}
+ .j-tile p,#pathways .pathway-copy p{font-size:16px;line-height:1.55;margin:0}.j-tile-copy .link{margin-top:4px}
+ #pathways .pathway-copy{display:flex;flex-direction:column;gap:12px}
+ .j-character-intro{grid-template-columns:minmax(0,1fr);gap:20px}.j-character-intro>.journey-portrait{width:clamp(112px,34vw,160px);height:clamp(168px,51vw,240px);max-height:none;justify-self:start}
+}
+@media(max-width:350px){.j-tile,.pathway-card{gap:12px}.j-tile .link{font-size:11px}}
