@@ -116,3 +116,38 @@ body.sd-home main .hero{overflow:clip;height:auto;min-height:max(760px,100svh);m
   .e-collection article .e-actions{align-self:start}
  }
 }
+
+/* Programme photography */
+#programmes .columns article{min-width:0;padding-top:0;border:0}
+main img.session-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 24px}
+main .e-topics img.session-photo{aspect-ratio:16/9;object-position:center;margin-bottom:18px}
+main .e-topics #ai img.session-photo{object-position:center 44%}
+/* Our Name */
+#etymology .etym-chars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,52px);margin:32px 0;align-items:start}
+#etymology .char-card{padding:26px 0;border-top:2px solid #bc8b34}
+#etymology .char-meaning{margin:10px 0;font:500 clamp(28px,3vw,40px)/1.15 'Cormorant Garamond',Georgia,serif}
+#etymology .char-pinyin{color:#795413;font-size:14px;font-weight:800;letter-spacing:.05em}
+#etymology [lang=zh-Hant]{line-height:1.9}
+#etymology details{border-block:1px solid #cbbda5;margin-top:22px}
+#etymology summary{cursor:pointer;font-weight:800;padding:14px 0}
+#etymology summary:focus-visible{outline:3px solid #805609;outline-offset:3px}
+#etymology .name-part{padding:18px 0;border-top:1px solid #daceb8}
+#etymology .name-part p{margin:6px 0}
+#etymology .etym-connection-inner{max-width:760px}
+#etymology .etym-connection-inner strong{display:block;font-size:1.22em;margin-bottom:6px}
+/* GPS example and fees */
+.gps-case .gps-stages,.gps-fees .gps-cost{display:grid;gap:clamp(18px,3vw,42px);margin:28px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.gps-case .gps-stages{margin-bottom:0}
+.gps-stages div{border-top:1px solid #786747;padding-top:18px}
+.gps-stages strong{color:#f1c771}
+.gps-stages p{margin:8px 0 0}
+.gps-fees .gps-cost{grid-template-columns:4fr 5fr;border-block:1px solid #cbbda5;padding:32px 0}
+.gps-cost p{margin:12px 0 0}
+.gps-cost>div>:first-child{margin-top:0}
+.gps-cost>div+div{border-left:1px solid #cbbda5;padding-left:clamp(20px,3vw,46px)}
+.gps-cost .gps-price{display:block;font:500 clamp(44px,6vw,72px)/1.1 'Cormorant Garamond',Georgia,serif;color:#785111}
+.gps-fees>p{max-width:70ch}
+@media(max-width:760px){
+ #etymology .etym-chars,.gps-case .gps-stages,.gps-fees .gps-cost{grid-template-columns:1fr}
+ .gps-cost>div+div{border:0;border-top:1px solid #cbbda5;padding:22px 0 0}
+}
