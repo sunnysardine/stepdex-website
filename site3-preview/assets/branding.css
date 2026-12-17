@@ -64,3 +64,55 @@ body main a:focus-visible {outline:3px solid #080612; outline-offset:3px; box-sh
   }
 }
 @media (prefers-reduced-motion:reduce) {body main a {transition:none}}
+
+/* Gate E shared navigation and review layouts */
+.site-footer .footer-bottom{padding-bottom:112px;flex-wrap:wrap}
+.site-footer .footer-bottom address{font-style:normal;margin-top:10px;max-width:50ch;color:#efe8da}
+.site-footer address a{display:inline-block;padding:10px 0;text-decoration:underline;color:#f0c573}
+.e-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-top:22px}
+body main .e-actions a.sd-cta{margin:0;min-height:46px;max-width:100%}
+body main.e-page{overflow-wrap:anywhere}
+.e-page .hero{padding:clamp(40px,6vw,76px) 0;background-color:#161323}
+.e-page .hero h1{font:500 clamp(40px,6vw,80px)/1.03 'Cormorant Garamond',Georgia,serif;max-width:22ch;text-wrap:balance;margin:16px 0}
+.e-page .hero p{font-size:clamp(16px,1.6vw,19px);line-height:1.6;max-width:68ch}
+.e-page .wrap{width:min(1140px,calc(100% - 36px));margin:auto}
+.e-flow,.e-collection{padding:clamp(40px,6vw,80px) 0}
+.e-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.e-grid article{background:#fffbf3;border-top:3px solid #bc8b34;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.e-page h2,.e-page h3{font:500 clamp(32px,3.5vw,48px)/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:-.02em;margin:12px 0 18px;text-wrap:balance}
+.e-page h3{font-size:clamp(29px,3vw,40px)}
+.e-page article p{margin:0 0 20px}
+.e-page .e-rating{font-size:14px;color:#625237}
+.e-tag,.e-out strong{display:block;font:800 12px/1.55 'Nunito Sans',sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#795413}
+.e-page article .e-out{border-top:1px solid #ddcfb7;padding-top:18px;margin:20px 0 0}
+.e-out strong{margin-bottom:7px}
+.e-art{width:100%;display:block;background:#211a30;margin-top:auto}
+.tone1{background:#523124}.tone2{background:#10393c}.tone3{background:#39254a}
+.e-panel{margin:52px 0;padding:clamp(24px,5vw,60px);background:#100e1d;color:#fffbf3}
+.e-panel .e-tag{color:#f1c771}
+.e-panel p,.e-flow>p{max-width:70ch}
+.e-rate{font-weight:800;font-size:20px}
+.e-topics{margin-top:32px}
+.e-topics details{margin:24px 0}
+.e-topics summary{cursor:pointer;font-weight:800}
+.e-topics .e-actions{margin-top:auto}
+.e-page [id]{scroll-margin-top:24px}
+main .section-pillars .pillars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+main .section-pillars .pillar-char,main .char-card-inner .char-big{font:500 clamp(60px,6vw,82px)/1.25 'Noto Serif TC',serif;color:#805609}
+main .section-pillars .pillar-inner{padding:18px 0;border-top:2px solid #bc8b34}
+main .section-pillars .pillar-en{font-weight:800;font-size:19px}
+main .section-pillars .pillar-pinyin{font-size:14px}
+main .section-pillars .pillar-ghost,main .section-etymology [class$=ghost],main .pillars-ghost,main .founder-ghost{display:none}
+@media(max-width:900px){main .section-pillars .pillars-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.e-grid{grid-template-columns:1fr}.e-page .hero h1{font-size:clamp(37px,9vw,54px)}}
+@media(max-width:600px){.e-actions{flex-direction:column;gap:10px}main .section-pillars .pillars-grid{grid-template-columns:1fr}.site-footer .footer-bottom{padding-bottom:140px}.e-page .wrap{width:calc(100% - 32px)}}
+body.sd-home main .hero{overflow:clip;height:auto;min-height:max(760px,100svh);max-height:none}
+@media(max-width:600px){body.sd-home main .hero{min-height:max(720px,100svh)}}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:761px){
+  .e-collection article{display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:12px}
+  .e-collection article h2,.e-collection article p,.e-collection article .e-actions{margin:0}
+  .e-collection article .e-art{grid-row:5}
+  .e-collection article .e-actions{align-self:start}
+ }
+}
