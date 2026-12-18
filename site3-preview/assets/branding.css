@@ -212,3 +212,21 @@ main .e-topics #ai img.session-photo{object-position:center 44%}
   .e-collection article .e-out{grid-row:7}
  }
 }
+
+/* Shared opening image frame. Let enlarged text expand the frame. */
+:root{--sd-hero-height:clamp(720px,44vw,820px)}
+body main>section:is(.hero,.j-intro):first-child{
+ box-sizing:border-box;display:flex;align-items:center;
+ min-height:var(--sd-hero-height)!important;height:auto!important;max-height:none!important;
+ padding-block:40px!important;
+}
+@media(max-width:900px){
+ :root{--sd-hero-height:720px}
+ body main>section:is(.hero,.j-intro):first-child{padding-block:32px!important}
+}
+
+body.sd-home main#home>.hero:first-child{padding-block:0!important}
+@media(max-width:900px){
+ body main>section.j-intro:first-child{padding-bottom:min(48vw,300px)!important;background-image:linear-gradient(#04110f,transparent 55%),var(--scene)}
+ body main>section.hero:first-child:has(.e-actions a[href="#sessions"]){padding-bottom:min(38vw,240px)!important;background-image:linear-gradient(#080612,transparent 60%),url('/assets/vistage-campfire.webp')}
+}
