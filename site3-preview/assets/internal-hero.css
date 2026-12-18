@@ -84,3 +84,32 @@ body>.sd-header{position:absolute;inset:0 0 auto;background:transparent;z-index:
 @media(max-width:360px){
  body main>section.sd-hero:first-child>.wrap>h1{font-size:clamp(48px,15vw,62px)}
 }
+
+/* DS4.5 Quiet Motion: same reveal timing as homepage, photo layer only. */
+body main>section.sd-hero:first-child{
+ position:relative;isolation:isolate;overflow:hidden;
+ background-image:none!important;
+}
+body main>section.sd-hero:first-child::before,
+body main>section.sd-hero:first-child::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+}
+body main>section.sd-hero:first-child::before{
+ z-index:-2;background-image:var(--hero-photo);
+ background-position:inherit;background-size:cover;background-repeat:no-repeat;
+ animation:sdQuietReveal 1.7s ease-out both;
+}
+body main>section.sd-hero:first-child::after{
+ z-index:-1;background-image:var(--shade);background-size:cover;
+}
+@keyframes sdQuietReveal{
+ from{opacity:.45;transform:scale(1.045)}
+ to{opacity:1;transform:scale(1)}
+}
+@media(max-width:1000px){
+ body main>section.sd-hero:first-child::before{background-position:var(--mobile-focus)}
+ body main>section.sd-hero:first-child::after{background-image:var(--mobile-shade)}
+}
+@media(prefers-reduced-motion:reduce){
+ body main>section.sd-hero:first-child::before{animation:none}
+}
