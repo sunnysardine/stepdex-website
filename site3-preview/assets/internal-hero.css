@@ -38,3 +38,33 @@ main section.sd-gallery:first-child>.wrap>*{max-width:40%}
  body main>section.sd-hero:first-child>.wrap{width:calc(100% - 32px)}
  main section.sd-hero:first-child>.wrap>h1{margin-block:16px}
 }
+
+/* DS4.5: homepage-inspired mobile hero; desktop and homepage unchanged. */
+@media(max-width:1000px){
+ body main>section.sd-hero:first-child{
+  --mobile-focus:65% center;
+  --mobile-shade:linear-gradient(90deg,#080612d9,#08061299 55%,#08061240),linear-gradient(0deg,#08061280,transparent 45%);
+  min-height:max(720px,100svh)!important;height:auto!important;max-height:none!important;
+  padding:0!important;align-items:center!important;overflow:clip;
+  background-color:#080612!important;
+  background-image:var(--mobile-shade),var(--hero-photo)!important;
+  background-size:cover,cover,cover!important;
+  background-position:center,center,var(--mobile-focus)!important;
+  background-repeat:no-repeat!important;
+ }
+ body main>section.sd-hero:first-child>.wrap{box-sizing:border-box;width:calc(100% - 48px);padding:100px 0 48px;margin:auto}
+ body main>section.sd-hero:first-child>.wrap>*{max-width:100%;min-width:0}
+ body main>section.sd-hero:first-child>.wrap>h1{font-size:clamp(44px,10vw,76px);line-height:1.04;letter-spacing:-.035em;margin:18px 0;overflow-wrap:break-word;text-wrap:balance}
+ body main>section.sd-hero:first-child>.wrap>p{font-size:19px;line-height:1.65;max-width:550px;color:#f2eee7}
+ body main>section.sd-hero:first-child:has(a[href="#sessions"]){--mobile-focus:68% center}
+ body main>section.sd-hero.j-intro:first-child{--mobile-focus:76% center}
+ body main>section.sd-hero.sd-gallery:first-child{--mobile-focus:74% center}
+ body main>section.sd-hero:first-child[style*="about-banyan"]{--mobile-focus:68% center}
+ body main>section.sd-hero:first-child[style*="collection-pavilion"]{--mobile-focus:64% center}
+ body main>section.sd-hero:first-child[style*="experts-sunrise"]{--mobile-focus:61% center}
+ body main>section.sd-hero:first-child[style*="contact-riverside"]{--mobile-focus:84% center}
+}
+@media(max-width:480px){
+ body main>section.sd-hero:first-child>.wrap{width:calc(100% - 48px)}
+ body main>section.sd-hero:first-child>.wrap>h1{font-size:clamp(40px,10.5vw,54px)}
+}
