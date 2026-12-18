@@ -68,3 +68,7 @@ main section.sd-gallery:first-child>.wrap>*{max-width:40%}
  body main>section.sd-hero:first-child>.wrap{width:calc(100% - 48px)}
  body main>section.sd-hero:first-child>.wrap>h1{font-size:clamp(40px,10.5vw,54px)}
 }
+
+/* DS4.5 transparent navigation, matching the homepage. */
+body>.sd-header{position:absolute;inset:0 0 auto;background:transparent;z-index:20}
+@media(min-width:1001px){body main>section.sd-hero:first-child>.wrap{padding-top:82px;box-sizing:border-box}}
