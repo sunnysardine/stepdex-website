@@ -14,3 +14,7 @@
 .ai-story dt{font-weight:800}.ai-story dd{margin:0}
 .ai-story .e-panel dt{color:#edcb92}
 @media(max-width:540px){.ai-story dl{display:block}.ai-story dt{margin-top:16px}.quiet-roll .wrap{width:100%}}
+.quiet-roll details.vistage-names{max-width:1040px}
+.quiet-roll .vistage-names ul{line-height:2;text-align:center}
+.quiet-roll .vistage-names li{display:inline;margin:0;font:500 clamp(17px,1.45vw,21px)/2 'Nunito Sans',sans-serif;text-wrap:pretty}
+.quiet-roll .vistage-names li+li::before{content:" | " / "";white-space:pre;color:#dfbd80;padding:0 .34em}
