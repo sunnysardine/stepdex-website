@@ -1,0 +1,30 @@
+/* Quiet Experience V1.0 — DS4.5, responsive usability only. */
+:root{--qe-hero-min:clamp(720px,44vw,820px)}
+body main>section.sd-hero:first-child,body.sd-home main#home>.hero:first-child{
+ min-height:var(--qe-hero-min)!important;height:auto!important;max-height:none!important
+}
+@media(max-width:1000px){
+ :root{--qe-hero-min:max(720px,100svh)}
+ body main>section.sd-hero:first-child>.wrap{padding-bottom:48px;min-width:0}
+}
+body main>section.sd-hero:first-child>.wrap>.e-actions{max-width:100%}
+@media(min-width:1001px){body main>section.sd-hero:first-child>.wrap>.e-actions{max-width:55%}}
+/* Keep editorial role introductions and portrait cropping unchanged. */
+body main .qe-jump{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:10px;margin:0 auto;padding-block:clamp(24px,3vw,42px)}
+body main .qe-jump a.sd-cta{width:auto;max-width:100%;min-height:46px;min-width:44px}
+body main .qe-jump a.sd-cta:focus-visible{outline-offset:3px}
+body main [id]{scroll-margin-top:24px}
+#pathways .pathway-copy .sd-cta{margin-top:12px;align-self:flex-start;min-width:44px}
+#pathways .qe-touch-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding-block:7px}
+.qe-journey-next{max-width:880px;border-bottom:1px solid #9a886f;padding:24px 0 30px;margin-bottom:28px}
+.qe-journey-next>p{font:500 clamp(26px,3.6vw,40px)/1.25 'Cormorant Garamond',Georgia,serif;max-width:32ch;color:#1a1410}
+.qe-journey-next>.eyebrow{margin-bottom:12px}
+.j-chapter summary{min-height:44px}
+body main a:is(.sd-cta,.btn,.v-button,.btn-primary,.text-link,.pf-link){min-width:44px;min-height:44px}
+@media(pointer:coarse),(max-width:760px){
+ .site-footer .footer-grid>div:not(:first-child)>a{min-height:44px;display:flex;align-items:center;margin:0}
+ .site-footer address a{min-height:44px;min-width:44px}
+}
+.site-footer .footer-bottom{padding-bottom:24px}
+.qe-preview-note{white-space:normal}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body main a{transition:none!important}}
